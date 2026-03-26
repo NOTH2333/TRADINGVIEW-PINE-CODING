@@ -4,7 +4,8 @@
 
 这个仓库当前更偏向“指标资料库 + 学习笔记库”：
 
-- `指标/` 中保存原始指标脚本
+- `指标/Markdown/` 中保存 Markdown 格式的原始指标脚本
+- `指标/Pine/` 中保存可直接复制到 TradingView 的 `.pine` 文件
 - `指标逻辑解释/` 中保存逐个指标的逻辑说明
 - `指标说明索引.md` 用于把原始脚本和解释文档对应起来
 
@@ -13,6 +14,8 @@
 ```text
 TRADINGVIEW PINE CODING/
 ├─ 指标/
+│  ├─ Markdown/
+│  └─ Pine/
 ├─ 指标逻辑解释/
 ├─ 指标说明索引.md
 ├─ README.md
@@ -24,7 +27,8 @@ TRADINGVIEW PINE CODING/
 如果你只是想查看指标：
 
 1. 打开 [指标](./指标) 目录
-2. 选择你要看的 `.md` 指标文件
+2. 查看 [Markdown](./指标/Markdown) 里的 `.md` 文件，适合阅读和整理
+3. 复制 [Pine](./指标/Pine) 里的 `.pine` 文件，适合直接粘贴到 TradingView
 
 如果你想快速理解指标逻辑：
 
@@ -52,7 +56,12 @@ TRADINGVIEW PINE CODING/
 ### 趋势系统类
 
 - QQE MOD全中文高级看板与均线系统
+- QQE Matrix Ichimoku Pro
 - 全能趋势监控系统
+
+### 支撑阻力类
+
+- 支撑阻力综合指标
 
 ### 供需 / SMC / 结构交易类
 
@@ -74,13 +83,13 @@ TRADINGVIEW PINE CODING/
 
 ## 当前进度
 
-- 原始指标文件：13 个
-- 已完成逻辑解释：12 个
+- 原始指标文件：15 个
+- 已完成逻辑解释：14 个
 - 已建立分类索引：1 份
 
 尚未补充逻辑解释的文件：
 
-- [综合技清算水平.md](./指标/综合技清算水平.md)
+- [综合技清算水平.md](./指标/Markdown/综合技清算水平.md)
 
 ## 说明
 
@@ -91,4 +100,6 @@ TRADINGVIEW PINE CODING/
 
 - [指标说明索引.md](./指标说明索引.md)
 - [指标](./指标)
+- [指标/Markdown](./指标/Markdown)
+- [指标/Pine](./指标/Pine)
 - [指标逻辑解释](./指标逻辑解释)
